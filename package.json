@@ -1,0 +1,25 @@
+{
+  "name": "m3_abp_proyecto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch scss:assets/css"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [],
+  "author": "Claudia Curinao",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    
+  },
+  "homepage": "",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
+

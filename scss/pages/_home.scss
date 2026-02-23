@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as *;
+
+
+.home-intro{
+
+    &__title {
+        color: $color-primary;
+        font-weight: 800;
+    }
+
+    &__subtitle{
+        color: $color-secondary;
+        font-weight: 500;
+    }
+
+    &__text{
+        padding: 1rem 0;
+    }
+}
+
+
+.home-container-image{
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    &__image{
+        width: 100%;
+    }
+}
